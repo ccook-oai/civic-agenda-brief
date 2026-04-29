@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civic-agenda-brief"
+version = "0.1.0"
+description = "Generate concise public-facing markdown briefs from municipal agenda JSON."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Demo Repository" }
+]
+dependencies = []
+
+[project.scripts]
+civic-agenda = "civic_agenda.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

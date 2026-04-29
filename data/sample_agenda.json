@@ -1,0 +1,68 @@
+{
+  "city": "Riverton",
+  "body": "City Council",
+  "meeting_date": "2026-05-14",
+  "start_time": "18:30",
+  "location": "Riverton City Hall, Council Chambers",
+  "remote_url": "https://riverton.example.gov/meetings/2026-05-14",
+  "items": [
+    {
+      "id": "A-101",
+      "title": "Public hearing on downtown affordable housing overlay",
+      "department": "Planning and Community Development",
+      "topic": "housing",
+      "summary": "Consider an overlay district that allows additional density near transit when projects reserve at least 20 percent of units for income-qualified households.",
+      "public_hearing": true,
+      "consent_item": false,
+      "estimated_cost": 0,
+      "equity_note": "Could expand access to transit-rich neighborhoods if paired with tenant protections.",
+      "source_url": "https://riverton.example.gov/agendas/2026-05-14/a-101"
+    },
+    {
+      "id": "B-204",
+      "title": "Authorize safe routes to school construction contract",
+      "department": "Public Works",
+      "topic": "transportation",
+      "summary": "Award a contract for sidewalk infill, raised crosswalks, and signal timing changes around three elementary schools.",
+      "public_hearing": false,
+      "consent_item": false,
+      "estimated_cost": 1850000,
+      "equity_note": "Prioritizes corridors with high student pedestrian crash risk.",
+      "source_url": "https://riverton.example.gov/agendas/2026-05-14/b-204"
+    },
+    {
+      "id": "C-018",
+      "title": "Adopt consent calendar for routine procurement",
+      "department": "City Clerk",
+      "topic": "procurement",
+      "summary": "Approve routine purchasing, minutes, and administrative contract renewals listed in the staff packet.",
+      "public_hearing": false,
+      "consent_item": true,
+      "estimated_cost": 92000,
+      "source_url": "https://riverton.example.gov/agendas/2026-05-14/c-018"
+    },
+    {
+      "id": "D-077",
+      "title": "Update heat emergency response plan",
+      "department": "Emergency Management",
+      "topic": "climate",
+      "summary": "Revise cooling center thresholds, add multilingual SMS templates, and coordinate transportation for medically vulnerable residents.",
+      "public_hearing": false,
+      "consent_item": false,
+      "estimated_cost": 315000,
+      "equity_note": "Focuses outreach on census tracts with high heat exposure and limited home cooling.",
+      "source_url": "https://riverton.example.gov/agendas/2026-05-14/d-077"
+    },
+    {
+      "id": "E-309",
+      "title": "Receive quarterly police accountability dashboard",
+      "department": "Public Safety",
+      "topic": "public safety",
+      "summary": "Review quarterly trends for complaints, use-of-force reporting, call response times, and officer training compliance.",
+      "public_hearing": false,
+      "consent_item": false,
+      "estimated_cost": 0,
+      "source_url": "https://riverton.example.gov/agendas/2026-05-14/e-309"
+    }
+  ]
+}
