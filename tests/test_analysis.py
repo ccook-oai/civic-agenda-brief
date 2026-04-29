@@ -58,6 +58,34 @@ class AnalysisTests(unittest.TestCase):
             validate_notice(notice),
         )
 
+    def test_validate_notice_reports_duplicate_agenda_item_ids(self):
+        notice = MeetingNotice(
+            city="Riverton",
+            body="City Council",
+            meeting_date=date(2026, 5, 20),
+            start_time=time(19, 0),
+            location="City Hall",
+            remote_url="https://riverton.example.gov/meetings/2026-05-20",
+            items=(
+                AgendaItem(
+                    item_id="A-101",
+                    title="First item",
+                    department="Planning",
+                    topic="housing",
+                    summary="First item summary.",
+                ),
+                AgendaItem(
+                    item_id="A-101",
+                    title="Second item",
+                    department="Public Works",
+                    topic="transportation",
+                    summary="Second item summary.",
+                ),
+            ),
+        )
+
+        self.assertIn("Duplicate agenda item id: A-101.", validate_notice(notice))
+
 
 if __name__ == "__main__":
     unittest.main()
